@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SheetSense Playground — 纯本地 WASM 智能 Excel / CSV 结构化差异比对工作台</title>
+    <meta
+      name="description"
+      content="基于纯 Rust 编译至 WebAssembly 的 SheetSense 在线表格差异比对工具。支持多 Sheet Excel (.xlsx/.xls/.xlsb/.ods) 与 CSV/TSV 四阶段行列对齐、Luban 多行冻结表头、列重命名识别与双栏并排视图，文件 100% 在浏览器本地内存处理。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
